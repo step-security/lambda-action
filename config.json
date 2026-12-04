@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "appleboy/lambda-action",
+    "synced_tag": "v0.2.0",
+    "synced_commit": "4fec688b5266ca7848581d6d0a3e1092359edf1e",
+    "archived": false
+  }
+}
