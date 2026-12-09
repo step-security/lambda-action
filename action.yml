@@ -70,7 +70,7 @@ inputs:
 
 runs:
   using: "docker"
-  image: "Dockerfile"
+  image: "docker://ghcr.io/step-security/lambda-action:v0.2.0@sha256:050f84218aabe3e53cb98af4f894bc19972ecf3c2baaecbf0cca1181e4ce0b34" # v0.2.0
 
 branding:
   icon: "layers"
