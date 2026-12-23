@@ -1,4 +1,4 @@
-FROM ghcr.io/appleboy/drone-lambda:1.3.9@sha256:ad8fe68db5b67a05f1c239d9e00978bc8c60df0b7af97b9d39171f7baab1a18b
+FROM ghcr.io/appleboy/drone-lambda:1.4.5@sha256:de51ba43f4f8564678dc743f87daa8009c9f97cba8f18dd61221ecfbf0ead16e
 
 RUN apk add --no-cache jq curl
 
